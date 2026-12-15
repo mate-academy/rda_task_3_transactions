@@ -3,7 +3,7 @@ USE ShopDB;
 
 -- Some data should be created outside the transaction (here)
 INSERT INTO Orders (CustomerID, Date)
-VALUES (1, '2023-02-015');
+VALUES (1, '2023-02-15');
 SET @OrderID = LAST_INSERT_ID();
 -- Start the transaction 
 START TRANSACTION; 
