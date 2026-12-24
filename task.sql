@@ -5,9 +5,7 @@ USE ShopDB;
 INSERT INTO Orders (CustomerID, Date)
 VALUES (1, '2023-01-01');
 
-INSERT INTO OrderItems (OrderID, ProductID, Count)
-VALUES (1, 1, 1);
-
+SET @OrderID = LAST_INSERT_ID();
 -- Start the transaction 
 START TRANSACTION; 
 INSERT INTO OrderItems (OrderID, ProductID, Count)
